@@ -1,16 +1,13 @@
-## Hi there 👋
+# CamillaTeston
 
-<!--
-**CamillaTeston/camillateston** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent developer building lightweight CLI utilities, API tooling, and decentralized AI inference infrastructure.
 
-Here are some ideas to get you started:
+## Focus Areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI inference routing, metering, and unit economics
+- Lightweight Python & Node.js developer utilities
+- Open-source infrastructure automation
+
+## Featured Repositories
+
+- [business](https://github.com/CamillaTeston/business) — Zero-dependency unit economics & API margin calculator CLI
